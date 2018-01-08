@@ -7,8 +7,11 @@ Register an invasive plugin
 Scanner.registerPlugin("plugin-name", "Plugin Descritpion", ScanType.RISK_INVASIVE)
 ```
 
-## Enum
+### Enum
 Below the list of available properties:
 * RISK_INVASIVE
 * RISK_MID_INVASIVE
 * RISK_NOT_INVASIVE
+
+### Related Topics
+* (Scanner)[Scanner]
