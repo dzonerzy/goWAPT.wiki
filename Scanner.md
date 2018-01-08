@@ -17,6 +17,8 @@ Scanner.registerPlugin("Plugin Name", "Plugin Description", ScanType.RISK_INVASI
 ```
 This method will return a string containing the registered plugin name (it must be used with makePassedTest)
 
+For more info about `ScanType` take a look [here](ScanType)
+
 ### makePassedTest
 `makePassedTest` is the method used to create a new passed test, it must be used when vulnerability is found, below an example:
 
