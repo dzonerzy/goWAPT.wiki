@@ -6,7 +6,7 @@ Below the list of available methods:
 * [registerPlugin](#registerPlugin)
 * [makePassedTest](#makePassedTest)
 
-### registerPlugin
+### registerPlugin
 ssss
 
 ### makePassedTest
