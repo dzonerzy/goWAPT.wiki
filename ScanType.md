@@ -14,4 +14,4 @@ Below the list of available properties:
 * RISK_NOT_INVASIVE
 
 ### Related Topics
-* (Scanner)[Scanner]
+* [Scanner](Scanner)
