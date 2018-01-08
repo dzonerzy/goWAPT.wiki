@@ -40,7 +40,7 @@ function test(base_request){
 }
 ```
 
-### Additional Topics
+### Related Topics
 * [ScanType](ScanType)
 * [Utils](Utils)
 * [Vuln](Vuln)
