@@ -3,8 +3,8 @@ The Scanner class is the class used to register plugins and notify goWAPT about 
 
 ## Methods
 Below the list of available methods:
-* [registerPlugin](#registerPlugin)
-* [makePassedTest](#makePassedTest)
+* [registerPlugin](#registerplugin)
+* [makePassedTest](#makepassedtest)
 
 ### registerPlugin
 `registerPlugin` is the method used to register a new plugin inside goWAPT Scan engine, below and example:
