@@ -34,7 +34,7 @@ apache = Scanner.registerPlugin("Apache-Disc", "Try to check for non standard Ap
 
 function test(base_request){
    vulnerabilities = []
-   vuln = Scanner.makePassedTest("Apache diclose information via Server Header", base_request, "EMPTY RESPONSE", server,{"name": "Server"}, Vuln.CONFIDENCE_FIRM, Severity.INFO,apache)
+   vuln = Scanner.makePassedTest("Apache diclose information via Server Header", Utils.httpToString(base_request), "EMPTY RESPONSE", server,{"name": "Server"}, Vuln.CONFIDENCE_FIRM, Severity.INFO,apache)
    vulnerabilities.push(vuln)
    return vulnerabilities
 }
